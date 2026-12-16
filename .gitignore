@@ -1,0 +1,32 @@
+# Secrets & local configuration (contains API keys)
+config.json
+.env
+.env.*
+
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Runtime data, logs, and caches
+logs/
+memory_db/
+.cache/
+notes.txt
+reminders.txt
+screenshot*.png
+temp_*.png
+test_recording*.wav
+audio_devices.txt
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

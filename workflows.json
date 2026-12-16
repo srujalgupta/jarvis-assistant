@@ -1,0 +1,10 @@
+{
+    "work_mode": [
+        {"action": "open_safe_app", "kwargs": {"app_name": "chrome"}},
+        {"action": "open_safe_app", "kwargs": {"app_name": "notepad"}}
+    ],
+    "relax_mode": [
+        {"action": "open_safe_app", "kwargs": {"app_name": "edge"}},
+        {"action": "open_safe_app", "kwargs": {"app_name": "calculator"}}
+    ]
+}
